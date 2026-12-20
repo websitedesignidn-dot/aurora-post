@@ -1,0 +1,37 @@
+/* Aurora Post stage: a fixed 1280x720 canvas centred on a night backdrop. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% 30%, #10283f 0%, #050b18 62%, #02060f 100%);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #eaf6ff;
+}
+
+#stage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+}
+
+#sky {
+  width: min(1280px, 96vw);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  border: 1px solid rgba(140, 200, 230, 0.35);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 6px rgba(10, 26, 42, 0.55);
+  background: #071426;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+#fallback {
+  display: none;
+  text-align: center;
+  padding: 24px;
+}
